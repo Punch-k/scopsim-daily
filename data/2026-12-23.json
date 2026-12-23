@@ -16,59 +16,59 @@
  ],
  "weighed": 24,
  "brief": {
-  "headline": "Asian port congestion restricts capacity released by Suez transit returns",
-  "dek": "The day's top supply chain headlines from 10 trade outlets.",
+  "headline": "Court Paves Path for $30B of Additional Tariff Refunds",
+  "dek": "The day's top supply chain stories, picked from 11 trade outlets.",
   "tldr": [
-   "Asian port congestion restricts capacity released by Suez transit returns",
-   "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
-   "US to impose 100% tariff on anthracite coal imports"
+   "Court paves path for $30B of additional tariff refunds",
+   "Tariffs, war and automation: A visual look at 2026 supply chains",
+   "CMA CGM wants to up Los Angeles port capacity by 30%"
   ],
   "lead": {
    "id": 1,
-   "title": "Asian port congestion restricts capacity released by Suez transit returns",
-   "what": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertainty as to when we would see a full…",
+   "title": "Court Paves Path for $30B of Additional Tariff Refunds",
+   "what": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs.",
    "why": "",
    "watch": ""
   },
   "stories": [
    {
     "id": 2,
-    "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
-    "summary": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand."
+    "title": "Tariffs, War and Automation: A Visual Look at 2026 Supply Chains",
+    "summary": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year."
    },
    {
     "id": 3,
-    "title": "US to impose 100% tariff on anthracite coal imports",
-    "summary": "The US will impose a 100% tariff on most anthracite coal imports as it looks to protect the domestic industry from economic and national security threats. US President Donald…"
+    "title": "CMA CGM Wants to Up Los Angeles Port Capacity by 30%",
+    "summary": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved."
    },
    {
     "id": 4,
-    "title": "China launches first container freight rate swap for Middle East trade",
-    "summary": "China has launched its first container freight rate index swap covering the Middle East trade, marking a significant development in the country’s maritime derivatives market. The…"
+    "title": "Truckload Spot Rates Hit Record $3.81 as Rejections Surge",
+    "summary": "Spot rates rose to $3.81 a mile, their highest reading in the five-year PPI data series, while the rejection rate climbed to 16.47%—its highest since July—and accepted truckload volume dropped to the 7th percentile as…"
    },
    {
     "id": 5,
-    "title": "U.S., Colombia Tie up Trade Deal Easing Tariffs on Key Exports",
-    "summary": "Colombia said 81% of the value of its exports to the United States would be exempt from the reciprocal tariff, up from 69% currently..."
+    "title": "China Exporting Cheaper Goods to the US as More Tariffs Loom",
+    "summary": "Washington’s introduction of new trade measures against Beijing has resulted in a substantive downward shift in the value of goods from China since April 2025, according to economist and logistics consultant Walter…"
    },
    {
     "id": 6,
-    "title": "ENGINE: Global Bunker Fuel Availability Outlook",
-    "summary": "East of Suez VLSFO and HSFO supply remains constrained in Singapore as buyers have booked most terminal loading slots and barge capacity ahead of the Christmas holidays, a source…"
+    "title": "Cuba-bound Shipping Faces Mounting US Enforcement Risks",
+    "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington."
    },
    {
     "id": 7,
-    "title": "Sanctions now cover a fifth of global crude tanker capacity",
-    "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical…"
+    "title": "Texas Port Sets November Container Record as Imports Surge 28%",
+    "summary": "Port Houston handled a November-record 79,407 TEUs, up 13% year over year."
    },
    {
     "id": 8,
-    "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
-    "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing…"
+    "title": "Union Pacific Fumbles Latest STB Directives for Norfolk Southern Merger",
+    "summary": "Union Pacific did not fully abide by an order to look into comments made by its CEO regarding rate increases, according to the Surface Transportation Board."
    }
   ],
-  "theme": "utilization",
-  "lesson": "Running close to full capacity leaves no room for variability, so queues and delays grow fast. Some slack is what keeps service steady."
+  "theme": "landed-cost",
+  "lesson": "The cheapest unit price is not the cheapest supply. Freight, duties and delays all belong in the cost you compare."
  },
  "pulse": {
   "updated": "2026-12-23T22:56+00:00",
@@ -357,74 +357,74 @@
  },
  "cands": [
   {
-   "source": "The Loadstar",
-   "title": "Asian port congestion restricts capacity released by Suez transit returns",
-   "link": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/",
-   "date": "2026-12-23T13:18:44+00:00",
-   "summary": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertainty as to when we would see a full return to Suez transits, it is now claimed just north of 1% of the global box fleet is routing around the Cape ...",
+   "source": "Supply Chain Dive",
+   "title": "Court paves path for $30B of additional tariff refunds",
+   "link": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+   "date": "2026-12-23T15:29:00+00:00",
+   "summary": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs.",
    "also": [],
    "id": 1
   },
   {
-   "source": "FreightWaves",
-   "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
-   "link": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
-   "date": "2026-12-23T14:34:29+00:00",
-   "summary": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand.",
+   "source": "Supply Chain Dive",
+   "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+   "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+   "date": "2026-12-23T18:56:00+00:00",
+   "summary": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.",
    "also": [],
    "id": 2
   },
   {
-   "source": "Hellenic Shipping News",
-   "title": "US to impose 100% tariff on anthracite coal imports",
-   "link": "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/",
-   "date": "2026-12-23T22:00:31+00:00",
-   "summary": "The US will impose a 100% tariff on most anthracite coal imports as it looks to protect the domestic industry from economic and national security threats. US President Donald Trump proclaimed the new duty Dec. 21, citing findings and recommendations from a US Department of Commerce investigation into imports of anthracite and metallurgical coal. Anthracite ...",
+   "source": "Supply Chain Dive",
+   "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
+   "link": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
+   "date": "2026-12-22T15:49:37+00:00",
+   "summary": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
    "also": [],
    "id": 3
   },
   {
-   "source": "Container News",
-   "title": "China launches first container freight rate swap for Middle East trade",
-   "link": "https://container-news.com/china-launches-first-container-freight-rate-swap-for-middle-east-trade/",
-   "date": "2026-12-23T11:37:26+00:00",
-   "summary": "China has launched its first container freight rate index swap covering the Middle East trade, marking a significant development in the country’s maritime derivatives market. The Maritime Silk Road Container Freight Swap was introduced at a launch ceremony in Sanya, Hainan, as part of a collaborative initiative between Zhejiang and Hainan to develop the international […]",
+   "source": "FreightWaves",
+   "title": "Truckload Spot Rates Hit Record $3.81 as Rejections Surge",
+   "link": "https://www.freightwaves.com/news/truckload-spot-rates-hit-record-3-81-as-rejections-surge",
+   "date": "2026-12-22T15:46:58+00:00",
+   "summary": "Spot rates rose to $3.81 a mile, their highest reading in the five-year PPI data series, while the rejection rate climbed to 16.47%—its highest since July—and accepted truckload volume dropped to the 7th percentile as the Christmas holiday shutdown begins. This week’s SONAR Pricing Power Index (PPI): 78 (unchanged). The composite held unchanged as the […]",
    "also": [],
    "id": 4
   },
   {
-   "source": "SupplyChainBrain",
-   "title": "U.S., Colombia Tie up Trade Deal Easing Tariffs on Key Exports",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582659/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports",
-   "date": "2026-12-22T14:44:03+00:00",
-   "summary": "Colombia said 81% of the value of its exports to the United States would be exempt from the reciprocal tariff, up from 69% currently...",
+   "source": "The Loadstar",
+   "title": "China exporting cheaper goods to the US as more tariffs loom",
+   "link": "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom/",
+   "date": "2026-12-22T12:08:41+00:00",
+   "summary": "Washington’s introduction of new trade measures against Beijing has resulted in a substantive downward shift in the value of goods from China since April 2025, according to economist and logistics consultant Walter Kemmsies. Mr Kemmsies told The Loadstar the value of those imports had fallen almost 33%, while tonnage declined 9%, suggesting trade with China was changing, rather than disappearing from the American market. “This implies that US imports from China have ...",
    "also": [],
    "id": 5
   },
   {
-   "source": "Hellenic Shipping News",
-   "title": "ENGINE: Global Bunker Fuel Availability Outlook",
-   "link": "https://www.hellenicshippingnews.com/engine-global-bunker-fuel-availability-outlook-7/",
-   "date": "2026-12-23T22:00:57+00:00",
-   "summary": "East of Suez VLSFO and HSFO supply remains constrained in Singapore as buyers have booked most terminal loading slots and barge capacity ahead of the Christmas holidays, a source said. VLSFO needs lead times of 13-18 days and HSFO 12-15 days. LSMGO lead times have lengthened to around 10 days. All major grades remain in ...",
+   "source": "Splash247",
+   "title": "Cuba-bound shipping faces mounting US enforcement risks",
+   "link": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/",
+   "date": "2026-12-23T20:40:17+00:00",
+   "summary": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement activity beyond conventional oil tanker operations to include containerised fuel shipments. Ambrey director of …",
    "also": [],
    "id": 6
   },
   {
-   "source": "Splash247",
-   "title": "Sanctions now cover a fifth of global crude tanker capacity",
-   "link": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
-   "date": "2026-12-23T20:54:21+00:00",
-   "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, published on Tuesday, put the proportion of global shipping tonnage subject to individual sanctions listings at …",
+   "source": "FreightWaves",
+   "title": "Texas port sets November container record as imports surge 28%",
+   "link": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
+   "date": "2026-12-22T19:33:04+00:00",
+   "summary": "Port Houston handled a November-record 79,407 TEUs, up 13% year over year.",
    "also": [],
    "id": 7
   },
   {
-   "source": "gCaptain",
-   "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
-   "link": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
-   "date": "2026-12-22T21:26:10+00:00",
-   "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+   "source": "Supply Chain Dive",
+   "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
+   "link": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
+   "date": "2026-12-23T18:02:00+00:00",
+   "summary": "Union Pacific did not fully abide by an order to look into comments made by its CEO regarding rate increases, according to the Surface Transportation Board.",
    "also": [],
    "id": 8
   }
