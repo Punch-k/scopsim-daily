@@ -7,8 +7,8 @@ One supply chain news brief every morning: a TL;DR, the lead story (what happene
 ## How it works
 - `.github/workflows/daily.yml` runs every day at 11:07 UTC (and on demand from the Actions tab).
 - `daily_brief.py` reads 12 trade-press feeds, picks the day's stories, writes the brief and renders the static site into `docs/` (served by GitHub Pages).
-- **Writer:** GitHub Models through the workflow's own token, so there's no key to manage. If that fails it tries Gemini (only when a `GEMINI_API_KEY` repo secret exists), and failing both it publishes a plain headline digest so no day is skipped.
+- **Writer:** Gemini, when a `GEMINI_API_KEY` repo secret exists (one request a day fits the free tier). Without a key, or if Gemini fails, it publishes a plain headline digest so no day is skipped.
 - Briefs are written only from each outlet's headline and feed summary, and every story links to the original article.
 - Each day's raw brief is saved in `data/YYYY-MM-DD.json`; pages are re-rendered from it on every run.
 
-Run locally: `python daily_brief.py` (without a token it produces the headline digest).
+Run locally: `python daily_brief.py` (without `GEMINI_API_KEY` it produces the headline digest).

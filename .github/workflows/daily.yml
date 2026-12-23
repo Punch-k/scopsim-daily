@@ -10,7 +10,6 @@ on:
         default: false
 permissions:
   contents: write
-  models: read
 concurrency:
   group: daily
   cancel-in-progress: false
@@ -26,7 +25,6 @@ jobs:
       - name: Write and render today's brief
         run: python daily_brief.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FORCE: ${{ inputs.force && '1' || '0' }}
       - name: Publish

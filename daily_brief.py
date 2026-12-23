@@ -3,8 +3,8 @@
 
 1. Reads trade-press RSS feeds (ocean, air, trucking, warehousing, procurement).
 2. Picks the day's lead story and the other key stories from the last 36 hours.
-3. Writes a TL;DR in SCOPSim's voice. Writers, in order: GitHub Models (the workflow's own token,
-   no key needed), Gemini (only if GEMINI_API_KEY is set), then a plain headline digest so no day is skipped.
+3. Writes a TL;DR in SCOPSim's voice with Gemini (when the GEMINI_API_KEY secret is set); without a key, or if
+   Gemini fails, it publishes a plain headline digest so no day is skipped.
 4. Renders static pages into docs/: one page per day, index.html (latest), archive.html, feed.xml, sitemap.xml.
 
 Standard library only. Summaries are written from each outlet's own headline and feed summary, never the
@@ -197,23 +197,6 @@ def prompt(cands, day):
             {"role": "user", "content": f"Today is {day:%B %d, %Y}. Candidate stories:\n" + json.dumps(rows, ensure_ascii=False)}]
 
 
-def github_models(msgs):
-    tok = os.environ.get("GITHUB_TOKEN")
-    if not tok:
-        raise RuntimeError("no GITHUB_TOKEN")
-    last = None
-    for model in dict.fromkeys([os.environ.get("DAILY_MODEL") or "openai/gpt-4.1", "openai/gpt-4.1-mini"]):
-        try:
-            r = post_json("https://models.github.ai/inference/chat/completions",
-                          {"model": model, "messages": msgs, "temperature": 0.3, "max_tokens": 2000, "response_format": {"type": "json_object"}},
-                          {"Authorization": "Bearer " + tok, "Accept": "application/json"})
-            return r["choices"][0]["message"]["content"], "GitHub Models · " + model
-        except Exception as e:
-            last = e
-            log("github models", model, "failed:", str(e)[:200])
-    raise last
-
-
 def gemini(msgs):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
@@ -266,7 +249,7 @@ def digest(cands):
 
 def write(cands, day):
     msgs = prompt(cands, day)
-    for writer in (github_models, gemini):
+    for writer in (gemini,):
         try:
             raw, by = writer(msgs)
             return validate(raw, cands), by
