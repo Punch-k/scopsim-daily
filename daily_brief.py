@@ -36,7 +36,6 @@ FEEDS = [
     ("FreightWaves", "https://www.freightwaves.com/feed"),
     ("SupplyChainBrain", "https://www.supplychainbrain.com/rss"),
     ("gCaptain", "https://gcaptain.com/feed/"),
-    ("Air Cargo News", "https://www.aircargonews.net/feed/"),
     ("Logistics Manager", "https://www.logisticsmanager.com/feed/"),
     ("Hellenic Shipping News", "https://www.hellenicshippingnews.com/feed/"),
     ("Transport Topics", "https://www.ttnews.com/rss.xml"),
@@ -56,14 +55,14 @@ NOISE = ("webinar", "podcast", "sponsored", "award", "appoints", "appointed", "p
 STOP = set("the a an and or of to in on for with at by from as is are be its it this that into over after amid new says said will".split())
 
 THEMES = {  # concept -> (label, SCOPSim link, button)
-    "bullwhip": ("The bullwhip effect", SCOP + "insights/bullwhip.html", "Read: The Bullwhip Effect"),
-    "landed-cost": ("Landed cost", SCOP + "insights/landed-cost.html", "Read: Landed Cost"),
-    "utilization": ("Capacity utilization", SCOP + "insights/utilization.html", "Read: The 100% Utilization Trap"),
-    "inventory": ("Inventory and safety stock", SCOP + "play/", "Practise It in SCOPSim"),
-    "transport-modes": ("Transport mode choice", SCOP + "play/", "Practise It in SCOPSim"),
-    "sourcing": ("Sourcing decisions", SCOP + "sourcing/", "Open Sourcing Studio"),
-    "warehousing": ("Warehouse operations", SCOP + "warehouse/", "Open Warehouse Floor"),
-    "demand": ("Demand signals", SCOP + "relay/", "Play Bullwhip Relay"),
+    "bullwhip": ("The Bullwhip Effect", SCOP + "insights/bullwhip.html", "Read: The Bullwhip Effect"),
+    "landed-cost": ("Landed Cost", SCOP + "insights/landed-cost.html", "Read: Landed Cost"),
+    "utilization": ("Capacity Utilization", SCOP + "insights/utilization.html", "Read: The 100% Utilization Trap"),
+    "inventory": ("Inventory and Safety Stock", SCOP + "play/", "Practise It in SCOPSim"),
+    "transport-modes": ("Transport Mode Choice", SCOP + "play/", "Practise It in SCOPSim"),
+    "sourcing": ("Sourcing Decisions", SCOP + "sourcing/", "Open Sourcing Studio"),
+    "warehousing": ("Warehouse Operations", SCOP + "warehouse/", "Open Warehouse Floor"),
+    "demand": ("Demand Signals", SCOP + "relay/", "Play Bullwhip Relay"),
 }
 THEME_WORDS = {
     "bullwhip": ("demand swing", "overstock", "destock", "restock", "order"), "landed-cost": ("tariff", "duty", "customs", "landed"),
@@ -116,6 +115,34 @@ def clean(t):
     t = re.sub(r"<[^>]+>", " ", html.unescape(t or ""))
     t = re.sub(r"\s+", " ", html.unescape(t)).strip()
     return re.sub(r"\s*(The post .* appeared first on .*|Continue reading.*|Read more.*)$", "", t)
+
+
+MINOR = set("a an and as at but by for from in into nor of on or over per the to via vs with".split())
+
+
+def title_case(t):
+    """Title Case that keeps acronyms, mixed case and numbers as written (US, Asia-US, VLSFO, 3%)."""
+    out = []
+    for i, w in enumerate((t or "").split()):
+        core = w.strip("\"'‘’“”(")
+        if (core.isupper() and len(core) > 1) or any(ch.isupper() for ch in core[1:]) or any(ch.isdigit() for ch in core):
+            out.append(w)
+        elif i > 0 and core.lower() in MINOR and not out[-1].endswith(":"):
+            out.append(w.lower())
+        else:
+            j = next((k for k, ch in enumerate(w) if ch.isalpha()), None)
+            out.append(w if j is None else w[:j] + w[j].upper() + w[j + 1:])
+    return " ".join(out)
+
+
+def sentences(t, n):
+    """Cut at a sentence end when one falls in the second half of the limit, else at a word."""
+    t = (t or "").strip()
+    if len(t) <= n:
+        return t
+    cut = t[:n]
+    m = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
+    return cut[: m + 1] if m > n * 0.45 else clip(t, n)
 
 
 def clip(t, n):
@@ -236,18 +263,18 @@ def pick_theme(c):
     return max(THEMES, key=lambda k: sum(w in t for w in THEME_WORDS[k]))
 
 
-def digest(cands):
+def digest(cands, scanned):
     """No AI available: a plain digest built from the outlets' own headlines, so the day still publishes."""
     lead, rest = cands[0], cands[1:8]
     theme = pick_theme(lead)
-    return {"headline": clip(lead["title"], 100), "dek": f"The day's top supply chain headlines from {len({c['source'] for c in cands})} trade outlets.",
+    return {"headline": title_case(clip(lead["title"], 100)), "dek": f"The day's top supply chain stories, picked from {scanned} trade outlets.",
             "tldr": [clip(c["title"], 160) for c in cands[:3]],
-            "lead": {"id": lead["id"], "title": lead["title"], "what": clip(lead["summary"], 300), "why": "", "watch": ""},
-            "stories": [{"id": c["id"], "title": c["title"], "summary": clip(c["summary"], 180)} for c in rest],
+            "lead": {"id": lead["id"], "title": title_case(lead["title"]), "what": sentences(lead["summary"], 320), "why": "", "watch": ""},
+            "stories": [{"id": c["id"], "title": title_case(c["title"]), "summary": sentences(c["summary"], 220)} for c in rest],
             "theme": theme, "lesson": LESSON[theme]}
 
 
-def write(cands, day):
+def write(cands, day, scanned):
     msgs = prompt(cands, day)
     for writer in (gemini,):
         try:
@@ -255,7 +282,7 @@ def write(cands, day):
             return validate(raw, cands), by
         except Exception as e:
             log(writer.__name__, "unusable:", str(e)[:300])
-    return digest(cands), "digest"
+    return digest(cands, scanned), "digest"
 
 
 # ---------- 3. pages ----------
@@ -318,7 +345,7 @@ NAV = f"""<nav class="top"><div class="wrap">
 
 FOOT = f"""<footer class="foot"><div class="wrap">
   <div class="foot-grid">
-    <div class="foot-brand"><a class="logo" href="{SCOP}"><img src="{SCOP}assets/logo.svg" width="30" height="30" alt="">SCOP<span>Sim</span></a>
+    <div class="foot-brand"><a class="logo" href="{SCOP}"><img src="{SCOP}assets/logo.svg" width="30" height="30" alt=""><b>SCOP<span>Sim</span></b></a>
       <p>A 12-week supply chain operations simulation for MBA and business students, and for teams that run real supply chains.</p>
       <p class="fine2">Free for students · runs in your browser · installs on Android</p></div>
     <div><h4>Product</h4><a href="{SCOP}play/">Launch simulation</a><a href="{SCOP}#how">How it works</a><a href="{SCOP}#pricing">Plans</a><a href="{SCOP}#faq">FAQ</a></div>
@@ -383,7 +410,8 @@ def render_day(b, recent):
     L, lc = b["brief"]["lead"], by_id[b["brief"]["lead"]["id"]]
     th = THEMES[b["brief"]["theme"]]
     also = f' (also covered by {", ".join(lc.get("also", [])[:3])})' if lc.get("also") else ""
-    lead = f'<h2>The Lead: {E(L["title"])}</h2><p>{E(L["what"])}</p>'
+    same = L["title"].strip().lower() == b["brief"]["headline"].strip().lower()
+    lead = (f'<h2>The Lead</h2>' if same else f'<h2>The Lead: {E(L["title"])}</h2>') + f'<p>{E(L["what"])}</p>'
     if L["why"]:
         lead += f'<h3>Why It Matters</h3><p>{E(L["why"])}</p>'
     if L["watch"]:
@@ -480,7 +508,7 @@ def main():
         cands = candidates(items, used, now)
         if len(cands) < 6:
             sys.exit(f"only {len(cands)} usable stories; not publishing today")
-        brief, by = write(cands, now)
+        brief, by = write(cands, now, len(sources))
         try:
             pulse = json.loads(fetch(PULSE))
         except Exception as e:
