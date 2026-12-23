@@ -494,7 +494,7 @@ def main():
     if any(b["date"] == day for b in briefs) and os.environ.get("FORCE") != "1":
         log("brief for", day, "exists; re-rendering pages only")
     else:
-        used = {c["link"] for b in briefs if b["date"] >= (now.date() - timedelta(days=10)).isoformat() for c in b["cands"]
+        used = {c["link"] for b in briefs if day > b["date"] >= (now.date() - timedelta(days=10)).isoformat() for c in b["cands"]
                 if c["id"] in {b["brief"]["lead"]["id"], *[s["id"] for s in b["brief"]["stories"]]}}
         items, sources = [], []
         for name, url in FEEDS:
