@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://punch-k.github.io/scopsim-daily/sitemap.xml

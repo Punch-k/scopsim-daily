@@ -1,0 +1,432 @@
+{
+ "date": "2026-12-23",
+ "by": "digest",
+ "sources": [
+  "The Loadstar",
+  "Splash247",
+  "Container News",
+  "Seatrade Maritime",
+  "Supply Chain Dive",
+  "FreightWaves",
+  "SupplyChainBrain",
+  "gCaptain",
+  "Logistics Manager",
+  "Hellenic Shipping News",
+  "Transport Topics"
+ ],
+ "weighed": 24,
+ "brief": {
+  "headline": "Asian port congestion restricts capacity released by Suez transit returns",
+  "dek": "The day's top supply chain headlines from 10 trade outlets.",
+  "tldr": [
+   "Asian port congestion restricts capacity released by Suez transit returns",
+   "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+   "US to impose 100% tariff on anthracite coal imports"
+  ],
+  "lead": {
+   "id": 1,
+   "title": "Asian port congestion restricts capacity released by Suez transit returns",
+   "what": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertainty as to when we would see a full…",
+   "why": "",
+   "watch": ""
+  },
+  "stories": [
+   {
+    "id": 2,
+    "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+    "summary": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand."
+   },
+   {
+    "id": 3,
+    "title": "US to impose 100% tariff on anthracite coal imports",
+    "summary": "The US will impose a 100% tariff on most anthracite coal imports as it looks to protect the domestic industry from economic and national security threats. US President Donald…"
+   },
+   {
+    "id": 4,
+    "title": "China launches first container freight rate swap for Middle East trade",
+    "summary": "China has launched its first container freight rate index swap covering the Middle East trade, marking a significant development in the country’s maritime derivatives market. The…"
+   },
+   {
+    "id": 5,
+    "title": "U.S., Colombia Tie up Trade Deal Easing Tariffs on Key Exports",
+    "summary": "Colombia said 81% of the value of its exports to the United States would be exempt from the reciprocal tariff, up from 69% currently..."
+   },
+   {
+    "id": 6,
+    "title": "ENGINE: Global Bunker Fuel Availability Outlook",
+    "summary": "East of Suez VLSFO and HSFO supply remains constrained in Singapore as buyers have booked most terminal loading slots and barge capacity ahead of the Christmas holidays, a source…"
+   },
+   {
+    "id": 7,
+    "title": "Sanctions now cover a fifth of global crude tanker capacity",
+    "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical…"
+   },
+   {
+    "id": 8,
+    "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+    "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing…"
+   }
+  ],
+  "theme": "utilization",
+  "lesson": "Running close to full capacity leaves no room for variability, so queues and delays grow fast. Some slack is what keeps service steady."
+ },
+ "pulse": {
+  "updated": "2026-12-23T22:56+00:00",
+  "indicators": [
+   {
+    "id": "suez",
+    "label": "Suez Canal Transits",
+    "unit": "ships / day",
+    "note": "Ships through Suez per day (7-day average), Asia-Europe trade route",
+    "freq": "daily",
+    "value": 43.0,
+    "dec": 0,
+    "date": "2026-12-20",
+    "yoy_pct": 4.2,
+    "spark": [
+     37.1,
+     34.1,
+     37.3,
+     37.0,
+     37.0,
+     36.7,
+     38.0,
+     38.6,
+     42.1,
+     41.3,
+     42.9,
+     40.1,
+     39.1,
+     41.4,
+     41.0,
+     42.1,
+     39.1,
+     40.4,
+     41.9,
+     41.0,
+     40.4,
+     43.1,
+     45.0,
+     43.9
+    ],
+    "source": "https://portwatch.imf.org/pages/cb5856222a5b4105adc6ee7e880a1730"
+   },
+   {
+    "id": "panama",
+    "label": "Panama Canal Transits",
+    "unit": "ships / day",
+    "note": "Ships through Panama per day (7-day average), Asia-Americas trade route",
+    "freq": "daily",
+    "value": 28.0,
+    "dec": 0,
+    "date": "2026-12-20",
+    "yoy_pct": -14.6,
+    "spark": [
+     29.7,
+     31.7,
+     31.3,
+     31.3,
+     30.1,
+     30.1,
+     31.3,
+     31.2,
+     31.7,
+     32.0,
+     31.7,
+     31.5,
+     30.7,
+     32.4,
+     33.8,
+     34.8,
+     34.3,
+     29.7,
+     32.2,
+     29.0,
+     28.1,
+     27.3,
+     27.5,
+     27.9
+    ],
+    "source": "https://portwatch.imf.org/pages/cb5856222a5b4105adc6ee7e880a1730"
+   },
+   {
+    "id": "DCOILBRENTEU",
+    "label": "Brent Crude",
+    "unit": "$ / bbl",
+    "note": "Global oil benchmark, the main driver of bunker fuel and freight costs",
+    "freq": "daily",
+    "value": 101.36,
+    "dec": 2,
+    "date": "2026-12-08",
+    "yoy_pct": 60.1,
+    "spark": [
+     79.27,
+     75.438,
+     72.733,
+     68.135,
+     64.453,
+     71.445,
+     71.041,
+     67.87,
+     67.985,
+     64.543,
+     63.797,
+     62.544,
+     66.602,
+     70.887,
+     103.135,
+     117.287,
+     107.139,
+     85.399,
+     83.759,
+     91.076,
+     114.159,
+     123.927,
+     95.662,
+     98.842
+    ],
+    "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+   },
+   {
+    "id": "PALLFNFINDEXM",
+    "label": "Global Commodities",
+    "unit": "IMF index",
+    "note": "IMF index of all primary commodity prices (2016 = 100)",
+    "freq": "monthly",
+    "value": 224.9,
+    "dec": 1,
+    "date": "2026-10-01",
+    "yoy_pct": 34.0,
+    "spark": [
+     166.22,
+     166.7,
+     172.88,
+     172.28,
+     167.65,
+     162.75,
+     161.19,
+     166.18,
+     165.76,
+     163.35,
+     167.46,
+     167.81,
+     168.64,
+     170.78,
+     180.41,
+     184.26,
+     218.77,
+     214.29,
+     214.47,
+     194.63,
+     193.62,
+     205.53,
+     223.14,
+     224.91
+    ],
+    "source": "https://fred.stlouisfed.org/series/PALLFNFINDEXM"
+   }
+  ],
+  "news": [
+   {
+    "title": "US Rail Traffic Up 11.3%: Coal and Intermodal Surprises",
+    "link": "https://www.freightwaves.com/news/us-rail-traffic-up-11-3-coal-and-intermodal-surprises",
+    "source": "FreightWaves",
+    "date": "2026-12-23T22:52:51+00:00"
+   },
+   {
+    "title": "Maersk cuts emergency surcharges from Indian Subcontinent to Latin America",
+    "link": "https://container-news.com/maersk-cuts-emergency-surcharges-from-indian-subcontinent-to-latin-america/",
+    "source": "Container News",
+    "date": "2026-12-23T21:30:40+00:00"
+   },
+   {
+    "title": "U.S. Announces $5.9B in Deals and Commitments at the U.S.-Africa Business Summit",
+    "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582844/us-announces-59b-in-deals-and-commitments-at-the-usafrica-business-summit",
+    "source": "SupplyChainBrain",
+    "date": "2026-12-23T20:40:00+00:00"
+   },
+   {
+    "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+    "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+    "source": "Supply Chain Dive",
+    "date": "2026-12-23T18:56:00+00:00"
+   },
+   {
+    "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+    "link": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+    "source": "gCaptain",
+    "date": "2026-12-23T18:36:43+00:00"
+   },
+   {
+    "title": "Two ships hit off Basra within two hours",
+    "link": "https://www.seatrade-maritime.com/security/two-ships-hit-off-basra-within-two-hours",
+    "source": "Seatrade Maritime",
+    "date": "2026-12-23T14:13:48+00:00"
+   },
+   {
+    "title": "Asian port congestion restricts capacity released by Suez transit returns",
+    "link": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/",
+    "source": "The Loadstar",
+    "date": "2026-12-23T13:18:44+00:00"
+   },
+   {
+    "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
+    "link": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/",
+    "source": "Splash247",
+    "date": "2026-12-23T09:00:00+00:00"
+   },
+   {
+    "title": "NTI Hits $5.03!",
+    "link": "https://www.freightwaves.com/news/nti-hits-5-03",
+    "source": "FreightWaves",
+    "date": "2026-12-23T22:52:01+00:00"
+   },
+   {
+    "title": "Europe Bets on Factory Know-How in AI Robot Race Against U.S., China",
+    "link": "https://www.supplychainbrain.com/warehousing/warehouse-automation/article/16582839/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china",
+    "source": "SupplyChainBrain",
+    "date": "2026-12-23T19:11:21+00:00"
+   },
+   {
+    "title": "ASRY and Seven Seas Group establish shipyard partnership in Oman",
+    "link": "https://container-news.com/asry-and-seven-seas-group-establish-shipyard-partnership-in-oman/",
+    "source": "Container News",
+    "date": "2026-12-23T19:00:54+00:00"
+   },
+   {
+    "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
+    "link": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
+    "source": "Supply Chain Dive",
+    "date": "2026-12-23T18:02:00+00:00"
+   },
+   {
+    "title": "Five Stories That Shook the Maritime World in 2026",
+    "link": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
+    "source": "gCaptain",
+    "date": "2026-12-23T17:02:34+00:00"
+   },
+   {
+    "title": "Transpacific space squeeze persists despite surge in fleet capacity",
+    "link": "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/",
+    "source": "The Loadstar",
+    "date": "2026-12-23T13:17:52+00:00"
+   },
+   {
+    "title": "Season's Greetings from the Seatrade Maritime News Team",
+    "link": "https://www.seatrade-maritime.com/event-news/season-s-greetings-from-the-seatrade-maritime-news-team",
+    "source": "Seatrade Maritime",
+    "date": "2026-12-23T13:17:13+00:00"
+   },
+   {
+    "title": "US slashes offshore decom guarantees by $6.2bn",
+    "link": "https://splash247.com/us-slashes-offshore-decom-guarantees-by-6-2bn/",
+    "source": "Splash247",
+    "date": "2026-12-23T08:57:14+00:00"
+   },
+   {
+    "title": "CloudTrucks Burned $142M. Now What?",
+    "link": "https://www.freightwaves.com/news/cloudtrucks-burned-142m-now-what",
+    "source": "FreightWaves",
+    "date": "2026-12-23T22:49:02+00:00"
+   },
+   {
+    "title": "Weathernews and Veracity by DNV team up to simplify maritime emissions compliance",
+    "link": "https://container-news.com/weathernews-and-veracity-by-dnv-team-up-to-simplify-maritime-emissions-compliance/",
+    "source": "Container News",
+    "date": "2026-12-23T17:00:21+00:00"
+   },
+   {
+    "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+    "link": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+    "source": "gCaptain",
+    "date": "2026-12-23T16:45:43+00:00"
+   },
+   {
+    "title": "Court paves path for $30B of additional tariff refunds",
+    "link": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+    "source": "Supply Chain Dive",
+    "date": "2026-12-23T15:29:00+00:00"
+   },
+   {
+    "title": "Canada Diversifies Trade in Tariff-Free Sectors, While Manufacturers Struggle",
+    "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582778/canada-diversifies-trade-in-tarifffree-sectors-while-manufacturers-struggle",
+    "source": "SupplyChainBrain",
+    "date": "2026-12-23T15:01:13+00:00"
+   }
+  ]
+ },
+ "cands": [
+  {
+   "source": "The Loadstar",
+   "title": "Asian port congestion restricts capacity released by Suez transit returns",
+   "link": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/",
+   "date": "2026-12-23T13:18:44+00:00",
+   "summary": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertainty as to when we would see a full return to Suez transits, it is now claimed just north of 1% of the global box fleet is routing around the Cape ...",
+   "also": [],
+   "id": 1
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+   "link": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
+   "date": "2026-12-23T14:34:29+00:00",
+   "summary": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand.",
+   "also": [],
+   "id": 2
+  },
+  {
+   "source": "Hellenic Shipping News",
+   "title": "US to impose 100% tariff on anthracite coal imports",
+   "link": "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/",
+   "date": "2026-12-23T22:00:31+00:00",
+   "summary": "The US will impose a 100% tariff on most anthracite coal imports as it looks to protect the domestic industry from economic and national security threats. US President Donald Trump proclaimed the new duty Dec. 21, citing findings and recommendations from a US Department of Commerce investigation into imports of anthracite and metallurgical coal. Anthracite ...",
+   "also": [],
+   "id": 3
+  },
+  {
+   "source": "Container News",
+   "title": "China launches first container freight rate swap for Middle East trade",
+   "link": "https://container-news.com/china-launches-first-container-freight-rate-swap-for-middle-east-trade/",
+   "date": "2026-12-23T11:37:26+00:00",
+   "summary": "China has launched its first container freight rate index swap covering the Middle East trade, marking a significant development in the country’s maritime derivatives market. The Maritime Silk Road Container Freight Swap was introduced at a launch ceremony in Sanya, Hainan, as part of a collaborative initiative between Zhejiang and Hainan to develop the international […]",
+   "also": [],
+   "id": 4
+  },
+  {
+   "source": "SupplyChainBrain",
+   "title": "U.S., Colombia Tie up Trade Deal Easing Tariffs on Key Exports",
+   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582659/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports",
+   "date": "2026-12-22T14:44:03+00:00",
+   "summary": "Colombia said 81% of the value of its exports to the United States would be exempt from the reciprocal tariff, up from 69% currently...",
+   "also": [],
+   "id": 5
+  },
+  {
+   "source": "Hellenic Shipping News",
+   "title": "ENGINE: Global Bunker Fuel Availability Outlook",
+   "link": "https://www.hellenicshippingnews.com/engine-global-bunker-fuel-availability-outlook-7/",
+   "date": "2026-12-23T22:00:57+00:00",
+   "summary": "East of Suez VLSFO and HSFO supply remains constrained in Singapore as buyers have booked most terminal loading slots and barge capacity ahead of the Christmas holidays, a source said. VLSFO needs lead times of 13-18 days and HSFO 12-15 days. LSMGO lead times have lengthened to around 10 days. All major grades remain in ...",
+   "also": [],
+   "id": 6
+  },
+  {
+   "source": "Splash247",
+   "title": "Sanctions now cover a fifth of global crude tanker capacity",
+   "link": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
+   "date": "2026-12-23T20:54:21+00:00",
+   "summary": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, published on Tuesday, put the proportion of global shipping tonnage subject to individual sanctions listings at …",
+   "also": [],
+   "id": 7
+  },
+  {
+   "source": "gCaptain",
+   "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+   "link": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+   "date": "2026-12-22T21:26:10+00:00",
+   "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+   "also": [],
+   "id": 8
+  }
+ ]
+}
